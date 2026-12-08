@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T10:41:52Z",
+  "updated_at": "2026-12-08T00:09:09Z",
   "channels": {
     "stable": {
       "latest": "2.3.1",
@@ -178,8 +178,8 @@
       ]
     },
     "develop": {
-      "latest": "54b8171",
-      "published_at": "2026-12-07T10:31:15Z"
+      "latest": "f006457",
+      "published_at": "2026-12-07T20:46:00Z"
     }
   }
 }
